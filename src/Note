@@ -1,0 +1,76 @@
+ To interect with ehe browser and the webpage
+
+<dependency>
+      <groupId>org.seleniumhq.selenium</groupId>
+      <artifactId>selenium-java</artifactId>
+      <version>4.35.0</version>
+    </dependency>
+
+To bring the current version of the browser
+
+    <dependency>
+          <groupId>io.github.bonigarcia</groupId>
+          <artifactId>webdrivermanager</artifactId>
+          <version>5.7.0</version>
+        </dependency>
+
+Organize the test and validate the feature
+for organizing--use different Annotation like @Test,
+@Beforeclass,@Afterclass,and priority,depends on methood
+parallel Testing, TestGroup
+for validating--Assert,AssertEqual
+    dependency>
+      <groupId>org.testng</groupId>
+      <artifactId>testng</artifactId>
+      <version>7.11.0</version>
+      <scope>test</scope>
+    </dependency>
+
+        <dependency>
+          <groupId>io.rest-assured</groupId>
+          <artifactId>rest-assured</artifactId>
+          <version>5.5.5</version>
+          <scope>test</scope>
+        </dependency>
+
+For Behaviour driven development,We express our behaviour by using
+Gherkin this is readable for everyone
+          <dependency>
+          <groupId>io.cucumber</groupId>
+          <artifactId>cucumber-java</artifactId>
+          <version>7.21.0</version>
+        </dependency>
+To helps us to execute the test
+        <dependency>
+          <groupId>io.cucumber</groupId>
+          <artifactId>cucumber-testng</artifactId>
+          <version>7.21.0</version>
+        </dependency>
+
+        Selenium wait
+        Implecite Wait-Global wait-this will wait a perticuler time before throwing an exception
+
+        Explicite wait-on a perticuler wait
+        a. WebDriverWait-we only use this one
+        b. Thread.sleep
+
+        1.Name====
+        2.id
+        3.Class
+        4.Linktext---When we have <a>
+        5.partial linktext---<a>
+        6.Xpath
+
+        When we used Xath---Whwn the elements doesnt have attribute
+        like id,name,cass
+        How many Xpath--
+        1. absolute--Starts from root node(starts with single /)
+
+        2.Relative--Starts from anywhere in the DOM and Starts with //)
+        we mostly use Relative Xpath----
+
+        How to Write Relative Xpath
+        //tagname[@attribute='vale']
+1. text() === //tagname[text() = 'value']
+2. contains(text()) == //tagname[contains(text(), 'value')]
+3 Parent cild -//div[@id ='sticklynavbar']/div/div/nav/div[3]/div/span
